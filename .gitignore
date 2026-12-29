@@ -24,3 +24,14 @@ votes.json
 
 # Ókóðuð frumgerð síðunnar — má aldrei fara á GitHub
 page_source.html
+
+# Staðbundnar skrár sem eiga aldrei að fara á GitHub (ókóðuð gögn og gömul tól)
+houses.json
+wishlist_data.json
+build_encrypted_pages.py
+fetch_wishlist.py
+server.py
+sync_requests_to_issues.py
+oland_2027.ics
+README.md
+.env.example
